@@ -1,0 +1,19 @@
+# build artifacts
+build/
+build-*/
+out/
+output/
+*.o
+*.a
+*.so
+*.pyc
+__pycache__/
+
+# local tooling
+.vscode/
+.idea/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
